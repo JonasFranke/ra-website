@@ -1,24 +1,21 @@
 import Image, { type StaticImageData } from "next/image";
 import Link from "next/link";
-import Blumendeko from "#/references/blumendeko.jpg";
-import Dekoschal from "#/references/dekoschal.webp";
+import Blumendeko from "#/references/blumendeko.webp";
 import GrauerStoreWellenband from "#/references/grauer_store_wellenband.webp";
 import Plissee2Fenster from "#/references/plissee_2_fenster.webp";
 import PlisseeGelb from "#/references/plissee_gelb.webp";
-import PlisseeKindergarten from "#/references/plissee_kindergarten.webp";
 import PlisseeModern from "#/references/plissee_modern.webp";
 import PlisseeSonderanfertigung from "#/references/plissee_sonderanfertigung.webp";
-import PunkteStore from "#/references/punkte_store.webp";
 import Raffrollos from "#/references/raffrollos.webp";
-import Raro from "#/references/raro.jpg";
-import Rund from "#/references/rund.jpeg";
-import Deckenschiene from "#/references/schwarze_deckenschiene.jpg";
-import Sonderform from "#/references/sonderform.jpg";
+import Raro from "#/references/raro.webp";
+import Rund from "#/references/rund.webp";
+import Deckenschiene from "#/references/schwarze_deckenschiene.webp";
+import Sonderform from "#/references/sonderform.webp";
 import { Masonry } from "./ui/masonry";
 
 type Reference = {
   src: StaticImageData;
-  alt?: string;
+  alt: string;
   id: number;
 };
 
@@ -60,10 +57,12 @@ export const referenceImages: Reference[] = [
   },
   {
     src: Rund,
+    alt: "Plissee an einem runden Fenster",
     id: 8,
   },
   {
     src: Sonderform,
+    alt: "Plissee in einer Sonderform",
     id: 9,
   },
   {
@@ -73,6 +72,7 @@ export const referenceImages: Reference[] = [
   },
   {
     src: Raro,
+    alt: "Raffrollos an einem Fenster",
     id: 11,
   },
 ];
