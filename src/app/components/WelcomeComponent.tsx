@@ -15,7 +15,7 @@ export default function WelcomeComponent() {
         </h1>
         <div className="md:basis-1/2 mt-3 md:mt-0">
           <p className="text-balance">
-            Ich bin Maren Franke, Raumausstatterin seit fast 30 Jahren, und
+            Ich bin Maren Franke, Raumausstatterin seit mehr als 30 Jahren, und
             fertige in meinem eigenen Nähatelier alles in Handarbeit an.
           </p>
           <Link href="#contact" aria-labelledby="contactbutton">
@@ -31,7 +31,7 @@ export default function WelcomeComponent() {
           <p className="text-balance">
             Ich biete Ihnen eine große Stoffauswahl namhafter Hersteller an.
             Daraus fertige ich maßgeschneiderte Raffrollos, Dekoschals und
-            Stores sowie Polster- und Sofakissen nach ihren Wünschen an.
+            Stores sowie Polster- und Sofakissen nach ihren Wünschen.
           </p>
           <br />
           <p className="text-balance font-bold">Meine Produktpalette</p>
@@ -65,7 +65,7 @@ export default function WelcomeComponent() {
             Ich berate Sie persönlich und individuell zu gewünschten Leistungen
             und Designs. Nach einem Aufmaß vor Ort erhalten Sie im nächsten
             Schritt ein verbindliches Angebot. Nach Auftragserteilung und
-            fachgerechter Anfertigung in meinen Nähatelier, vereinbaren wir
+            fachgerechter Anfertigung in meinem Nähatelier, vereinbaren wir
             einen zeitnahen Montagetermin.
           </p>
           <br />

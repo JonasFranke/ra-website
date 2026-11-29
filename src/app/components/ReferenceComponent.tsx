@@ -1,15 +1,16 @@
 import Image, { type StaticImageData } from "next/image";
 import Link from "next/link";
-import Dekoschal from "#/references/dekoschal.webp";
+import Blumendeko from "#/references/blumendeko.webp";
 import GrauerStoreWellenband from "#/references/grauer_store_wellenband.webp";
 import Plissee2Fenster from "#/references/plissee_2_fenster.webp";
 import PlisseeGelb from "#/references/plissee_gelb.webp";
-import PlisseeKindergarten from "#/references/plissee_kindergarten.webp";
 import PlisseeModern from "#/references/plissee_modern.webp";
 import PlisseeSonderanfertigung from "#/references/plissee_sonderanfertigung.webp";
-import PunkteStore from "#/references/punkte_store.webp";
-import RaffrolloGruen from "#/references/raffrollo-gruen-1.webp";
 import Raffrollos from "#/references/raffrollos.webp";
+import Raro from "#/references/raro.webp";
+import Rund from "#/references/rund.webp";
+import Deckenschiene from "#/references/schwarze_deckenschiene.webp";
+import Sonderform from "#/references/sonderform.webp";
 import { Masonry } from "./ui/masonry";
 
 type Reference = {
@@ -20,9 +21,9 @@ type Reference = {
 
 export const referenceImages: Reference[] = [
   {
-    src: Dekoschal,
-    alt: "Dekoschal",
     id: 1,
+    src: Blumendeko,
+    alt: "Blumendeko",
   },
   {
     src: GrauerStoreWellenband,
@@ -40,8 +41,8 @@ export const referenceImages: Reference[] = [
     id: 4,
   },
   {
-    src: PlisseeKindergarten,
-    alt: "Plissee",
+    src: Deckenschiene,
+    alt: "Deckenschiene in schwarz",
     id: 5,
   },
   {
@@ -55,19 +56,24 @@ export const referenceImages: Reference[] = [
     id: 7,
   },
   {
-    src: PunkteStore,
-    alt: "Punkte Store",
+    src: Rund,
+    alt: "Plissee an einem runden Fenster",
     id: 8,
   },
   {
-    src: RaffrolloGruen,
-    alt: "Raffrollo grün",
+    src: Sonderform,
+    alt: "Plissee in einer Sonderform",
     id: 9,
   },
   {
     src: Raffrollos,
     alt: "Raffrollos",
     id: 10,
+  },
+  {
+    src: Raro,
+    alt: "Raffrollos an einem Fenster",
+    id: 11,
   },
 ];
 
