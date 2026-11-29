@@ -15,7 +15,7 @@ import { Masonry } from "./ui/masonry";
 
 type Reference = {
   src: StaticImageData;
-  alt?: string;
+  alt: string;
   id: number;
 };
 
