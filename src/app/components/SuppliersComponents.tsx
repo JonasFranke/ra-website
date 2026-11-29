@@ -3,6 +3,7 @@ import Image, { type StaticImageData } from "next/image";
 import Link from "next/link";
 import AdoGoldkante from "#/suppliers/ado_goldkante_black.png";
 import Fischbacher1819 from "#/suppliers/fischbacher1819_logotype_main_rgb_white.png";
+import HoH from "#/suppliers/hoh.png";
 import Jab from "#/suppliers/jab.png";
 import Teba from "#/suppliers/teba-lifestyle-am-fenster.png";
 import {
@@ -46,6 +47,12 @@ export default function SuppliersComponent() {
       url: "https://jab.de",
       id: 4,
     },
+    {
+      src: HoH,
+      alt: "A House of happiness",
+      url: "https://www.ahouseofhappiness.com/de",
+      id: 5,
+    },
   ];
 
   return (
@@ -59,11 +66,15 @@ export default function SuppliersComponent() {
           <Carousel>
             <CarouselContent>
               {suppliers.map((image) => (
-                <CarouselItem key={image.id} className="dark:bg-slate-100 p-5">
+                <CarouselItem
+                  key={image.id}
+                  className="dark:bg-slate-100 p-5 flex items-center justify-center"
+                >
                   <Link
                     href={image.url as Route}
                     target="_blank"
                     rel="noopener noreferrer"
+                    className="flex items-center justify-center"
                   >
                     <Image
                       src={image.src}
