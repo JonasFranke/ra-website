@@ -36,8 +36,8 @@ export async function POST(request: Request) {
 
     if (turnstileResult.success) {
       const { error } = await resend.emails.send({
-        from: "no-reply@jonasfranke.xyz",
-        to: ["jfhb06@gmail.com"],
+        from: "no-reply@raumausstattung-franke.com",
+        to: ["info@raumausstattung-franke.com"],
         replyTo: validatedData.email,
         subject: "Anfrage auf der Website",
         react: await EmailTemplate({
