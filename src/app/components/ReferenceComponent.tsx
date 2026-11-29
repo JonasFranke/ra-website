@@ -6,16 +6,16 @@ import Plissee2Fenster from "#/references/plissee_2_fenster.webp";
 import PlisseeGelb from "#/references/plissee_gelb.webp";
 import PlisseeModern from "#/references/plissee_modern.webp";
 import PlisseeSonderanfertigung from "#/references/plissee_sonderanfertigung.webp";
+import Raffrollos from "#/references/raffrollos.webp";
 import Raro from "#/references/raro.webp";
 import Rund from "#/references/rund.webp";
 import Deckenschiene from "#/references/schwarze_deckenschiene.webp";
 import Sonderform from "#/references/sonderform.webp";
-import Raffrollos from "#/references/raffrollos.webp";
 import { Masonry } from "./ui/masonry";
 
 type Reference = {
   src: StaticImageData;
-  alt?: string;
+  alt: string;
   id: number;
 };
 
