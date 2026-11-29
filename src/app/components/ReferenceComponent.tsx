@@ -1,5 +1,6 @@
 import Image, { type StaticImageData } from "next/image";
 import Link from "next/link";
+import Blumendeko from "#/references/blumendeko.jpg";
 import Dekoschal from "#/references/dekoschal.webp";
 import GrauerStoreWellenband from "#/references/grauer_store_wellenband.webp";
 import Plissee2Fenster from "#/references/plissee_2_fenster.webp";
@@ -8,21 +9,24 @@ import PlisseeKindergarten from "#/references/plissee_kindergarten.webp";
 import PlisseeModern from "#/references/plissee_modern.webp";
 import PlisseeSonderanfertigung from "#/references/plissee_sonderanfertigung.webp";
 import PunkteStore from "#/references/punkte_store.webp";
-import RaffrolloGruen from "#/references/raffrollo-gruen-1.webp";
 import Raffrollos from "#/references/raffrollos.webp";
+import Raro from "#/references/raro.jpg";
+import Rund from "#/references/rund.jpeg";
+import Deckenschiene from "#/references/schwarze_deckenschiene.jpg";
+import Sonderform from "#/references/sonderform.jpg";
 import { Masonry } from "./ui/masonry";
 
 type Reference = {
   src: StaticImageData;
-  alt: string;
+  alt?: string;
   id: number;
 };
 
 export const referenceImages: Reference[] = [
   {
-    src: Dekoschal,
-    alt: "Dekoschal",
     id: 1,
+    src: Blumendeko,
+    alt: "Blumendeko",
   },
   {
     src: GrauerStoreWellenband,
@@ -40,8 +44,8 @@ export const referenceImages: Reference[] = [
     id: 4,
   },
   {
-    src: PlisseeKindergarten,
-    alt: "Plissee",
+    src: Deckenschiene,
+    alt: "Deckenschiene in schwarz",
     id: 5,
   },
   {
@@ -55,19 +59,21 @@ export const referenceImages: Reference[] = [
     id: 7,
   },
   {
-    src: PunkteStore,
-    alt: "Punkte Store",
+    src: Rund,
     id: 8,
   },
   {
-    src: RaffrolloGruen,
-    alt: "Raffrollo grün",
+    src: Sonderform,
     id: 9,
   },
   {
     src: Raffrollos,
     alt: "Raffrollos",
     id: 10,
+  },
+  {
+    src: Raro,
+    id: 11,
   },
 ];
 
