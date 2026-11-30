@@ -14,14 +14,14 @@ export default function ImagePage({
 
   if (!image) {
     return (
-      <section className="md:min-h-screen sm:h-min bg-white dark:bg-slate-800 dark:text-gray-200">
+      <section className="md:min-h-screen sm:h-min background foreground">
         <p>Image not found</p>
       </section>
     );
   }
 
   return (
-    <section className="flex flex-row md:min-h-screen sm:h-min bg-white dark:bg-slate-800 dark:text-gray-200 p-5">
+    <section className="flex flex-row md:min-h-screen sm:h-min background foreground p-5">
       <div className="pr-5">
         <BackButton />
       </div>

@@ -26,7 +26,7 @@ export default function HomePage() {
         <WelcomeComponent />
       </section>
       <hr />
-      <section className="md:min-h-screen sm:h-min bg-white dark:bg-slate-800 dark:text-gray-200">
+      <section className="md:min-h-screen sm:h-min foreground background">
         <SuppliersComponent />
         <ReferenceComponent />
       </section>

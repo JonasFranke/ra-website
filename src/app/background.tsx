@@ -19,7 +19,7 @@ function BackgroundComponent({ bgImg, children }: BackgroundProps) {
           objectFit: "cover",
         }}
       />
-      <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+      <div className="absolute inset-0 bg-linear-to-t from-black/40 to-transparent"></div>
       <div className="h-full flex items-end p-6">{children}</div>
     </div>
   );

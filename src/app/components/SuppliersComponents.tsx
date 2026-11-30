@@ -58,7 +58,7 @@ export default function SuppliersComponent() {
   return (
     <div className="md:flex md:flex-row py-20 p-10">
       <div className="md:basis-1/4" />
-      <h1 className="uppercase text-gray-500 text-xl md:basis-1/4 dark:text-gray-400">
+      <h1 className="uppercase text-muted-foreground text-xl md:basis-1/4">
         Meine Partner
       </h1>
       <div className="md:basis-1/2 p-5 md:p-0">

@@ -58,12 +58,12 @@ export default function ContactComponent() {
 
   return (
     <section
-      className="md:min-h-screen sm:h-min bg-white dark:bg-slate-800 dark:text-gray-200"
+      className="md:min-h-screen sm:h-min background foreground"
       id="contact"
     >
       <div className="md:flex md:flex-row py-20 p-10">
         <div className="md:basis-1/4" />
-        <h1 className="uppercase text-gray-500 text-xl md:basis-1/4 dark:text-gray-400">
+        <h1 className="uppercase text-muted-foreground text-xl md:basis-1/4">
           Kontakt
         </h1>
         <div className="md:basis-1/3">
