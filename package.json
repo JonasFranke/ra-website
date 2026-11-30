@@ -6,7 +6,7 @@
   "scripts": {
     "build": "next build",
     "pages:build": "opennextjs-cloudflare",
-    "preview": "opennextjs-cloudflare build && wrangler versions upload",
+    "preview": "opennextjs-cloudflare build && wrangler preview",
     "deploy": "opennextjs-cloudflare build && wrangler deploy",
     "dev": "next dev --turbo",
     "lint": "biome lint",
