@@ -4,7 +4,7 @@ import InstaLinkComponent from "./components/InstaLinkComponent";
 
 const FooterComponent: FC = () => {
   return (
-    <footer className="px-6 md:px-20 py-10 bg-gray-200 dark:bg-gray-900 dark:text-gray-200">
+    <footer className="px-6 md:px-20 py-10 bg-secondary text-secondary-foreground">
       <div className="flex flex-col md:flex-row gap-y-4 md:gap-x-2 text-center md:text-left">
         <div className="hidden md:block md:basis-1/5" />
         <div className="md:basis-1/5">
@@ -19,7 +19,7 @@ const FooterComponent: FC = () => {
             E-Mail:{" "}
             <a
               href="mailto:info@raumausstattung-franke.com"
-              className="underline text-blue-600"
+              className="underline text-primary"
             >
               info@raumausstattung-franke.com
             </a>
@@ -27,11 +27,11 @@ const FooterComponent: FC = () => {
         </div>
         <div className="md:basis-1/5">
           <h1 className="uppercase font-mono">Impressum / Datenschutz</h1>
-          <Link href="/impressum" className="underline text-blue-600">
+          <Link href="/impressum" className="underline text-primary">
             Impressum
           </Link>
           <br />
-          <Link href="/privacy" className="underline text-blue-600">
+          <Link href="/privacy" className="underline text-primary">
             Datenschutz
           </Link>
         </div>

@@ -6,10 +6,10 @@ import { Button } from "./ui/button";
 
 export default function WelcomeComponent() {
   return (
-    <section className="md:min-h-screen sm:h-min bg-white dark:bg-slate-800 dark:text-gray-200">
+    <section className="md:min-h-screen sm:h-min foreground background">
       <div className="md:flex md:flex-row p-10 py-20">
         <div className="md:basis-1/4" />
-        <h1 className="uppercase text-gray-500 text-xl md:basis-1/4 dark:text-gray-400">
+        <h1 className="uppercase text-xl md:basis-1/4 text-muted-foreground">
           Alles aus einer Hand – vom Aufmaß bis zur fertigen Dekoration Ihres
           Fensters
         </h1>

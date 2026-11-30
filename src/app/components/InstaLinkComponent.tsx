@@ -6,7 +6,7 @@ export default function InstaLinkComponent() {
     <Link href="https://instagram.com/raumausstattung.franke" target="_blank">
       <SiInstagram
         title="Instagram"
-        className="fill-black hover:fill-gray-500 dark:fill-gray-200 transition duration-100"
+        className="fill-foreground hover:fill-muted-foreground transition duration-100"
         size={32}
       />
     </Link>
