@@ -4,9 +4,9 @@ import InstaLinkComponent from "./components/InstaLinkComponent";
 
 const FooterComponent: FC = () => {
   return (
-    <footer className="px-20 py-10 bg-gray-200 dark:bg-gray-900 dark:text-gray-200">
-      <div className="flex md:flex-row sm:flex-col sm:content-evenly sm:gap-x-2 ">
-        <div className="md:basis-1/5" />
+    <footer className="px-6 md:px-20 py-10 bg-gray-200 dark:bg-gray-900 dark:text-gray-200">
+      <div className="flex flex-col md:flex-row gap-y-4 md:gap-x-2 text-center md:text-left">
+        <div className="hidden md:block md:basis-1/5" />
         <div className="md:basis-1/5">
           <h1 className="uppercase font-mono pb-2">Raumausstattung Franke</h1>
           <p>Maren Franke</p>
