@@ -1,29 +1,56 @@
-# Create T3 App
+# Raumausstattung Franke
 
-This is a [T3 Stack](https://create.t3.gg/) project bootstrapped with `create-t3-app`.
+Website for **Raumausstattung Franke** ([raumausstattung-franke.com](https://raumausstattung-franke.com)), a Bremen-based interior design and custom sewing atelier.
 
-## What's next? How do I make an app with this?
+## What's Included
 
-We try to keep this project as simple as possible, so you can start with just the scaffolding we set up for you, and add additional things later when they become necessary.
+- **Landing Page & Showcase:** Hero section, welcome introduction, supplier logo carousel, and a masonry reference gallery with modal image previews.
+- **Contact Form:** Client-side validation with `react-hook-form` & Zod, spam protection via Cloudflare Turnstile, and email delivery via Resend & React Email.
+- **Theming & Legal Pages:** System-aware dark/light mode (`next-themes`) as well as Impressum and privacy policy pages.
+- **Security & SEO:** Configured security headers, `robots.txt`, and `sitemap.xml` generation.
 
-If you are not familiar with the different technologies used in this project, please refer to the respective docs. If you still are in the wind, please join our [Discord](https://t3.gg/discord) and ask for help.
+## Tech Stack
 
-- [Next.js](https://nextjs.org)
-- [NextAuth.js](https://next-auth.js.org)
-- [Prisma](https://prisma.io)
-- [Drizzle](https://orm.drizzle.team)
-- [Tailwind CSS](https://tailwindcss.com)
-- [tRPC](https://trpc.io)
+- **Runtime & Package Manager:** [Bun](https://bun.sh/) (with an optional Nix dev shell in `flake.nix`)
+- **Framework:** [Next.js 16](https://nextjs.org/) (App Router, React 19, React Compiler) & TypeScript
+- **Styling & UI:** [Tailwind CSS v4](https://tailwindcss.com/), [shadcn/ui](https://ui.shadcn.com/) (Radix UI), Lucide Icons, Embla Carousel, Sonner
+- **Linting & Formatting:** [Biome](https://biomejs.dev/), Husky & `lint-staged`, `treefmt`
+- **Deployment:** Cloudflare Workers via [OpenNext](https://opennext.js.org/cloudflare) & [Wrangler](https://developers.cloudflare.com/workers/wrangler/)
 
-## Learn More
+## Getting Started
 
-To learn more about the [T3 Stack](https://create.t3.gg/), take a look at the following resources:
+1. **Install dependencies:**
 
-- [Documentation](https://create.t3.gg/)
-- [Learn the T3 Stack](https://create.t3.gg/en/faq#what-learning-resources-are-currently-available) — Check out these awesome tutorials
+   ```bash
+   bun install
+   ```
 
-You can check out the [create-t3-app GitHub repository](https://github.com/t3-oss/create-t3-app) — your feedback and contributions are welcome!
+2. **Configure environment variables:**
 
-## How do I deploy this?
+   Copy `.env.example` to `.env` and fill in your keys:
 
-Follow our deployment guides for [Vercel](https://create.t3.gg/en/deployment/vercel), [Netlify](https://create.t3.gg/en/deployment/netlify) and [Docker](https://create.t3.gg/en/deployment/docker) for more information.
+   ```bash
+   cp .env.example .env
+   ```
+
+   - `RESEND_API_KEY` — Resend API key for contact form emails
+   - `TURNSTILE_SECRET_KEY` — Cloudflare Turnstile secret key
+
+3. **Run the development server:**
+
+   ```bash
+   bun run dev
+   ```
+
+## Scripts
+
+| Command               | Description                                             |
+| :-------------------- | :------------------------------------------------------ |
+| `bun run dev`         | Start the Next.js development server with Turbopack     |
+| `bun run build`       | Build the Next.js production bundle                     |
+| `bun run start`       | Start the Next.js production server                     |
+| `bun run lint`        | Lint the codebase with Biome                            |
+| `bun run pages:build` | Build for Cloudflare Workers via OpenNext               |
+| `bun run preview`     | Build and preview locally with Wrangler                 |
+| `bun run deploy`      | Build and deploy to Cloudflare Workers with Wrangler    |
+| `bun run report`      | Run a Lighthouse report against `http://127.0.0.1:3000` |
