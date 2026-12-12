@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import MarenFranke from "#/maren-franke-6.webp";
-import MarenFrankeZuschnitt from "#/maren-franke-zuschnitt.webp";
+import Stoff from "#/stoff.jpg";
+import Stoffmuster from "#/stoffmuster.jpg";
 import { Button } from "./ui/button";
 
 export default function WelcomeComponent() {
@@ -51,9 +51,10 @@ export default function WelcomeComponent() {
           </ul>
           <br />
           <Image
-            src={MarenFranke}
+            src={Stoffmuster}
             alt="Maren Franke mit einem Stoffmuster in der Hand"
             loading="lazy"
+            sizes="(min-width: 768px) 42vw, 100vw"
             placeholder="blur"
             className="h-auto md:w-10/12 sm:w-full"
           />
@@ -70,9 +71,10 @@ export default function WelcomeComponent() {
           </p>
           <br />
           <Image
-            src={MarenFrankeZuschnitt}
+            src={Stoff}
             alt="Maren Franke bei der Arbeit im Nähatelier"
             loading="lazy"
+            sizes="(min-width: 768px) 42vw, 100vw"
             placeholder="blur"
             className="h-auto md:w-10/12 sm:w-full"
           />

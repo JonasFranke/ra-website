@@ -81,6 +81,7 @@ export default function ModalPage({
                         key={image.id}
                         src={image.src}
                         alt={image.alt}
+                        sizes="(min-width: 768px) 33vw, 100vw"
                         placeholder="blur"
                         style={{
                           maxWidth: "100%",

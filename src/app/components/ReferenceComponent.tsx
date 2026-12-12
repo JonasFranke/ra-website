@@ -92,6 +92,7 @@ export default function ReferenceComponent() {
                 src={image.src}
                 alt={image.alt}
                 key={image.id}
+                sizes="(min-width: 1024px) 17vw, (min-width: 768px) 25vw, (min-width: 640px) 50vw, 100vw"
                 className="mb-4 rounded-lg shadow-md"
                 loading="lazy"
                 placeholder="blur"
