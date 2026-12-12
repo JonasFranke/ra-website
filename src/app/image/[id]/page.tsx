@@ -29,6 +29,7 @@ export default function ImagePage({
         src={image.src}
         alt={image.alt}
         placeholder="blur"
+        sizes="100vw"
         className="h-[calc(100vh-theme(padding.10))] w-auto"
       />
     </section>

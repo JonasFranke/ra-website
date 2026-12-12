@@ -1,4 +1,4 @@
-import BGImg from "#/maren-franke-1.webp";
+import BGImg from "#/hero-img.jpg";
 import BackgroundComponent from "./background";
 import ContactComponent from "./components/ContactComponent";
 import DarkModeToggleButtonComponent from "./components/DarkModeToggleButton";

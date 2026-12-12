@@ -11,10 +11,10 @@ function BackgroundComponent({ bgImg, children }: BackgroundProps) {
       <Image
         src={bgImg}
         alt="Background"
-        priority
+        fetchPriority="high"
         placeholder="blur"
         fill
-        sizes="100vw"
+        sizes="(max-aspect-ratio: 3/2) 150vh, 100vw"
         style={{
           objectFit: "cover",
         }}

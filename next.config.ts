@@ -55,6 +55,10 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   typedRoutes: true,
   reactCompiler: true,
+  images: {
+    formats: ["image/avif", "image/webp"],
+    qualities: [75, 85],
+  },
   async headers() {
     return [
       {
