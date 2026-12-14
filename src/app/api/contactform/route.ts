@@ -18,7 +18,7 @@ const contactSchema = z.object({
     .string()
     .min(1, { error: "Nachricht ist erforderlich" })
     .max(512, { error: "Nachricht darf maximal 512 Zeichen lang sein" }),
-  token: z.string(),
+  token: z.string().min(1).max(2048, { error: "Turnstile-Token ist zu lang" }),
 });
 
 export async function POST(request: Request) {
