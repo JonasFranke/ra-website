@@ -6,6 +6,7 @@ import Plissee2Fenster from "#/references/plissee_2_fenster.webp";
 import PlisseeGelb from "#/references/plissee_gelb.webp";
 import PlisseeModern from "#/references/plissee_modern.webp";
 import PlisseeSonderanfertigung from "#/references/plissee_sonderanfertigung.webp";
+import Primavera from "#/references/primavera.jpeg";
 import Raffrollos from "#/references/raffrollos.webp";
 import Raro from "#/references/raro.webp";
 import Rund from "#/references/rund.webp";
@@ -74,6 +75,11 @@ export const referenceImages: Reference[] = [
     src: Raro,
     alt: "Raffrollos an einem Fenster",
     id: 11,
+  },
+  {
+    src: Primavera,
+    alt: "Seitenschal Welle neben Wabenplissee",
+    id: 12,
   },
 ];
 
