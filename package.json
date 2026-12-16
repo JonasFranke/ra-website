@@ -19,14 +19,14 @@
     "@radix-ui/react-label": "^2.1.20",
     "@radix-ui/react-slot": "^1.5.3",
     "babel-plugin-react-compiler": "^19.1.0-rc.2",
-    "@hookform/resolvers": "^7.0.13",
-    "@opennextjs/cloudflare": "^1.20.20",
+    "@hookform/resolvers": "^7.0.21",
+    "@opennextjs/cloudflare": "^1.21.1",
     "@t3-oss/env-nextjs": "^0.13.8",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "embla-carousel-react": "^8.6.0",
     "geist": "^1.10.0",
-    "lucide-react": "^1.90.0",
+    "lucide-react": "^1.93.0",
     "next": "16.5.2",
     "next-themes": "^0.4.6",
     "next-turnstile": "^1.0.4",
@@ -34,10 +34,10 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-hook-form": "^7.93.0",
-    "resend": "^6.43.2",
+    "resend": "^6.45.0",
     "sonner": "^2.0.7",
     "tailwind-merge": "^3.7.3",
-    "tw-animate-css": "^1.3.7",
+    "tw-animate-css": "^1.5.0",
     "zod": "^4.1.1"
   },
   "devDependencies": {
@@ -50,11 +50,11 @@
     "husky": "^9.1.7",
     "lighthouse": "^13.8.0",
     "lint-staged": "^17.7.0",
-    "postcss": "^8.5.34",
+    "postcss": "^8.5.35",
     "react-email": "6.11.20",
     "tailwindcss": "4.3.5",
     "typescript": "^7.0.0",
-    "wrangler": "^4.173.1"
+    "wrangler": "^4.174.0"
   },
   "ct3aMetadata": {
     "initVersion": "7.37.0"
